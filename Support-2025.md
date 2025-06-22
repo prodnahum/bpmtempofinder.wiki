@@ -121,7 +121,7 @@ A: The app detects BPM between 30-300, covering most musical tempos from very sl
 A: Yes! BPM Tempo Finder works completely offline. No internet connection is required.
 
 **Q: Is the app free?**
-A: The app is free to download with ads. You can remove ads with an in-app purchase.
+A: The app is free to download.
 
 ### Technical Questions
 
@@ -157,22 +157,6 @@ A: The metronome plays on taps to help you stay in rhythm. You can disable this 
 **Q: Can I use the app for different music genres?**
 A: Yes! The app works with any music genre - pop, rock, jazz, electronic, classical, etc.
 
-### Purchase Questions
-
-**Q: How do I remove ads?**
-A: Go to Settings → Go Pro section → Tap "Remove Ads" → Complete the purchase.
-
-**Q: How much does the ad removal cost?**
-A: The price varies by region. Check the App Store for current pricing in your location.
-
-**Q: Can I restore my purchase on a new device?**
-A: Yes! Go to Settings → General → Tap "Restore Purchases" to restore your ad-free status.
-
-**Q: Is the purchase a subscription?**
-A: No, it's a one-time purchase that permanently removes ads.
-
-**Q: Can I get a refund?**
-A: Refunds are handled by Apple. Contact Apple Support through your App Store account.
 
 ## Privacy & Data
 
@@ -187,11 +171,6 @@ A: Refunds are handled by Apple. Contact Apple Support through your App Store ac
 - **Camera**: Not required
 - **Location**: Not required
 - **Notifications**: Optional for app updates
-
-### Third-Party Services
-- **Google AdMob**: Used for banner ads (only if ads not removed)
-- **Apple StoreKit**: Used for in-app purchases
-- **No other services**: We don't use any other third-party services
 
 ## Updates & Maintenance
 

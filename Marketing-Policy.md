@@ -6,7 +6,7 @@
 **Tagline**: "Tap to Find Your Beat - Accurate BPM Detector"  
 **Category**: Music & Utilities  
 **Platform**: iOS (iPhone & iPad)  
-**Price**: Free with in-app purchase to remove ads  
+**Price**: Free 
 **Target Audience**: Musicians, DJs, Producers, Music Students, Dancers
 
 ## Core Value Proposition
